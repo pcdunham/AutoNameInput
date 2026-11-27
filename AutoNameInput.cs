@@ -76,7 +76,7 @@ public sealed class AutoNameComponent : GH_Component
 
     protected override void RegisterInputParams(GH_InputParamManager p)
     {
-        p.AddBooleanParameter("Enable", "E", "Enable automatic naming.", GH_ParamAccess.item, false);
+        p.AddBooleanParameter("Enable", "E", "Enable automatic naming.", GH_ParamAccess.item, true);
         p.AddBooleanParameter("Run Now", "R", "Run a naming pass on demand (use a button).", GH_ParamAccess.item, false);
     }
 

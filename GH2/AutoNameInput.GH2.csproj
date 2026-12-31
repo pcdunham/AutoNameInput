@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- net8.0 is what Grasshopper 2 itself ships as; Rhino 9 loads it on .NET 8, 9 and 10. -->
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <TargetExt>.rhp</TargetExt>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <NoWarn>NU1701</NoWarn>
+    <AssemblyName>AutoNameInput.GH2</AssemblyName>
+    <RootNamespace>AutoNameInput.GH2</RootNamespace>
+    <Version>0.1.0</Version>
+    <Title>Auto Name Input</Title>
+    <Company>pcdunham</Company>
+    <Description>Rename Grasshopper 2 input objects from the inputs they are connected to.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Grasshopper2" Version="9.0.26300.9401" ExcludeAssets="runtime" />
+  </ItemGroup>
+</Project>
